@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mi Página Web</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>FORMULARIO DE REGISTRO</h1>
+  </header>
+
+  <main>
+    <section>
+        <section class="formulario">
+  <h2>INGRESA TUS DATOS PARA TENERTE EN NUESTRA BASE DE DATOS DE CLIENTES</h2>
+  <form action="https://formspree.io/f/https://formspree.io/f/xgvrvbzd" method="POST">
+    <label for="nombre">Nombres:</label>
+    <input type="text" id="nombre" name="nombre" required />
+
+    <label for="apellido">Apellidos:</label>
+    <input type="text" id="apellido" name="apellido" required />
+
+    <label for="fecha de nacimiento">Fecha de nacimiento:</label>
+    <input type="text" id="fecha de nacimiento" name="fecha de nacimiento" required />
+
+    <label for="genero">Genero:</label>
+    <input type="genero" id="genero" name="genero" required />
+
+    <label for="escolaridad">Escolaridad:</label>
+    <input type="escolaridad" id="escolaridad" name="escolaridad" required />
+
+    <label for="email">Correo electrónico:</label>
+    <input type="email" id="email" name="email" required />
+
+    <label for="telefono o celular">Teléfono o Celular:</label>
+    <input type="telefono o celular" id="telefono o celular" name="telefono o celular" />
+
+    <label for="asunto">Asunto:</label>
+    <input type="text" id="asunto" name="asunto" />
+
+  </form>
+  <!-- modify this form HTML and place wherever you want your form -->
+<form
+  action="https://formspree.io/f/xgvrvbzd"
+  method="POST"
+>
+
+  <label>
+    Detalle del mensaje:
+    <textarea name="message"></textarea>
+  </label>
+  <!-- your other form fields go here -->
+  <button type="submit">Send</button>
+</form>
+  <div id="confirmacion" style="display:none;">
+    <p>✅ ¡Gracias por tu mensaje, un asesor! Te respondera pronto.</p>
+  </div>
+</section>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>sistema de pago</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>COMPRA ONLINE</h1>
+  
+  </header>
+
+  <main>
+    <section>
+      <section class="formulario-pago">
+  <h2>Formulario de pedido</h2>
+  <form id="formulario-pedido">
+    <label for="nombre">Nombre:</label>
+    <input type="text" id="nombre" name="nombre" required />
+
+    <label for="producto">Producto:</label>
+    <input type="text" id="producto" name="producto" required />
+
+    <label for="cantidad">Cantidad:</label>
+    <input type="number" id="cantidad" name="cantidad" min="1" required />
+
+    <label for="direccion">Dirección de entrega:</label>
+    <textarea id="direccion" name="direccion" rows="3" required></textarea>
+
+    <button type="submit">Enviar pedido por WhatsApp</button>
+  </form>
+</section>
+    </section>
+  </main>
+
+   <footer>
+    <p>&copy; 2025 CERVECERÍA TRES BIRRAS </p>
+    <p>EL EXCESO DE ALCOHOL ES PERJUDICIAL PARA LA SALUD. PROHÍBASE EL EXPENDIO DE BEBIDAS EMBRIAGANTES A MENORES DE EDAD LEY 124 DE 1994</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
